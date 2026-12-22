@@ -6,13 +6,13 @@ Fictional practice case, not a real client. All amounts are in unstated currency
 Which three margin improvements should be pursued first, and what is each worth?
 
 ## Contents
-| Path | What it is |
-|---|---|
-| input/ | Original supplied data and data dictionary, unchanged |
-| scripts/analyze.py | Cleaning, constraint checks, KPIs, scenarios |
-| scripts/run_tests.py | Validation cases |
-| output/ | Cleaned orders, flagged rows, KPIs by group, ranked scenarios, metrics |
-| tests/ | validation-results.csv, synthetic test inputs, logs |
+ What it is |
+
+ Original supplied data and data dictionary, unchanged |
+ Cleaning, constraint checks, KPIs, scenarios |
+ Validation cases |
+ Cleaned orders, flagged rows, KPIs by group, ranked scenarios, metrics |
+ validation-results.csv, synthetic test inputs, logs |
 
 The decision memo and presentation are separate documents delivered with this package.
 
@@ -58,5 +58,3 @@ unit_price blank or > 0; unit_cost >= 0; returned 0 or 1. Cost above price is al
 - The ranking is sensitive to the assumptions (see output/ranked_scenarios.csv and the memo).
 - Return counts per category are small (7 to 14), so differences may be chance.
 
-## Tools
-Python and pandas, written and run with Claude (AI assistant).
