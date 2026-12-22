@@ -1,0 +1,4 @@
+rank,proposal,base_impact,low_impact,high_impact,assumption,pct_of_net_gp,margin_change_pp
+1,Reduce unit cost on low-margin orders,6580.88,2193.63,10968.14,3% lower unit cost (range 1% to 5%),2.62,0.92
+2,Avoid a share of returns,5339.08,2135.63,8542.52,"25% fewer returns, goods resaleable (range 10% to 40%)",2.12,0.04
+3,Raise price on low-margin orders,4273.56,1451.08,5684.8,"+2% price, 2% volume loss (range 6% to 0%)",1.7,0.6

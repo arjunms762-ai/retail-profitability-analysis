@@ -1,0 +1,33 @@
+{
+  "data": "SIMULATED",
+  "audit": {
+    "raw_rows": 525,
+    "exact_duplicates_removed": 25,
+    "unique_orders": 500,
+    "missing_price_excluded": 8,
+    "orders_in_kpis": 492,
+    "invalid_dates_kept_and_flagged": 10,
+    "category_labels_normalised": 9
+  },
+  "metrics": {
+    "booked_revenue": 774330.0,
+    "booked_gp": 272784.48,
+    "booked_margin_pct": 35.23,
+    "net_revenue": 716540.0,
+    "net_gp": 251428.17,
+    "net_margin_pct": 35.09,
+    "returned_orders": 40.0,
+    "returned_revenue": 57790.0,
+    "returned_gp": 21356.31,
+    "low_margin_orders": 171.0,
+    "low_margin_revenue": 284240.0,
+    "low_margin_gp": 64877.28,
+    "low_margin_cogs": 219362.72,
+    "returns_impact_if_written_off": 14447.5,
+    "combined_impact": 16061.9,
+    "combined_margin_change_pp": 1.51,
+    "price_breakeven_volume_loss_pct": 8.06,
+    "missing_price_units": 38.0,
+    "missing_price_cost": 3705.12
+  }
+}

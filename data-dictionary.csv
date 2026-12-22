@@ -1,0 +1,9 @@
+field,example,meaning_or_unit
+order_id,ORD-0073,Synthetic identifier; preserve as text
+date,2026-01-10,ISO date/time
+region,North,Region; fictional practice value
+category,Office,Category; fictional practice value
+quantity,4,Quantity; fictional practice value
+unit_price,250,Unit price; fictional practice value
+unit_cost,202.37,Unit cost; fictional practice value
+returned,1,Returned; fictional practice value

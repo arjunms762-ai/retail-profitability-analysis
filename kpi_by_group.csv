@@ -1,0 +1,9 @@
+group,orders,revenue,gross_profit,returned_orders,margin_pct,return_rate_pct,dimension
+Accessories,115,174760.0,60615.16,11,34.68,9.57,category
+Electronics,131,203170.0,73453.79,14,36.15,10.69,category
+Home,128,214540.0,77648.35,8,36.19,6.25,category
+Office,118,181860.0,61067.18,7,33.58,5.93,category
+East,138,198660.0,71036.01,11,35.76,7.97,region
+North,127,190870.0,68703.93,11,36.0,8.66,region
+South,116,174620.0,60641.07,11,34.73,9.48,region
+West,111,210180.0,72403.47,7,34.45,6.31,region

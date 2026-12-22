@@ -1,0 +1,10 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"Exit 0; matches independent calc: 492 orders, revenue 774330.00, gross profit 272784.48","Exit 0; 492 orders, revenue 774330.00, gross profit 272784.48",PASS,tests/logs/T01.log
+T04,Scenario impacts reconciled,Reduce unit cost on low-margin orders: 6580.88; Avoid a share of returns: 5339.08; Raise price on low-margin orders: 4273.56,Reduce unit cost on low-margin orders: 6580.88; Avoid a share of returns: 5339.08; Raise price on low-margin orders: 4273.56,PASS,"scripts/run_tests.py, output/ranked_scenarios.csv"
+T02a,Missing or empty input (file is empty),"Exit 2, 'file is empty', no output","Exit 2, 'INPUT REJECTED: file is empty', output written: False",PASS,tests/logs/T02a.log
+T02b,Missing or empty input (no data rows),"Exit 2, 'no data rows', no output","Exit 2, 'INPUT REJECTED: no data rows', output written: False",PASS,tests/logs/T02b.log
+T02c,Missing or empty input (file not found),"Exit 2, 'file not found', no output","Exit 2, 'INPUT REJECTED: file not found: tests/synthetic_inputs/does_not_exist.csv', output written: False",PASS,tests/logs/T02c.log
+T02d,Missing value: blank unit_price,"Exit 0; 1 row excluded, 1 row in KPIs","Exit 0; 1 excluded, 1 in KPIs",PASS,tests/logs/T02d.log
+T03a,Constraint violation: negative quantity,"Exit 2, 'quantity must be', no output","Exit 2, 'INPUT REJECTED: quantity must be a whole number >= 1: ['SYN-2']', output written: False",PASS,tests/logs/T03a.log
+T03b,Constraint violation: returned flag = 2,"Exit 2, 'returned must be', no output","Exit 2, 'INPUT REJECTED: returned must be 0 or 1: ['SYN-2']', output written: False",PASS,tests/logs/T03b.log
+T03c,Constraint violation: conflicting duplicate ID,"Exit 2, 'same order_id', no output","Exit 2, 'INPUT REJECTED: same order_id with different values: ['SYN-1', 'SYN-1']', output written: False",PASS,tests/logs/T03c.log
